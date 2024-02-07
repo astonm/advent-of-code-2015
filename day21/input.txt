@@ -1,0 +1,7 @@
+Hit Points: 100
+Damage: 0
+Armor: 0
+
+Hit Points: 100
+Damage: 8
+Armor: 2
