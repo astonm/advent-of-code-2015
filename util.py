@@ -5,7 +5,7 @@ import time
 from collections import *
 from collections.abc import *
 from dataclasses import *
-from typing import Type
+from typing import Type, Optional
 from functools import *
 from itertools import *
 from more_itertools import *
@@ -351,7 +351,7 @@ class Vector(list):
 def softconv(val, converter, default=None):
     try:
         return converter(val)
-    except ValueError:
+    except (ValueError, TypeError):
         return default
 
 
